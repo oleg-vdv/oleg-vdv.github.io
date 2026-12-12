@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Олег Вдовин: ИИ и безопасность</title>
+<meta name="claude:search" content="Одностраничный сайт-портфолио специалиста по информационной безопасности и ИИ. Услуги, открытые и закрытые продукты, порядок работы и контакты, с переключением русского, казахского и английского языка. Светло-каменный фон, кирпичный акцент и схема сети в шапке, похоже на личную визитку разработчика на GitHub Pages.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--ink:light-dark(#141210,#ece8e2);--mut:light-dark(#57524c,#a8a199);--pan:light-dark(#fff,#221f1c);--line:light-dark(#cfcac2,#3a3531);--acc:#c8371e;--acc2:light-dark(#c8371e,#e2563c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0;gap:12px;flex-wrap:wrap}
+nav b{font-size:18px}
+.lang{display:flex;border:1.5px solid var(--ink);border-radius:999px;overflow:hidden}
+.lang button{font:inherit;font-weight:500;background:none;color:var(--ink);border:0;padding:8px 16px;min-height:44px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center;padding:28px 0 56px}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 18px;font-weight:700}
+.lead{font-size:19px;max-width:34em;margin:0 0 26px;color:var(--ink)}
+.mail{margin:18px 0 0;color:var(--mut)}.mail a{color:var(--ink);font-weight:500}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:6px;font-weight:700;text-decoration:none;border:2px solid var(--ink)}
+.btn.p{background:var(--acc);border-color:var(--acc);color:#fff}
+.pic{background:var(--pan);border-radius:10px;padding:14px}
+.pic svg{width:100%;height:auto;display:block}
+.pic text{font:600 13px "Schibsted Grotesk",sans-serif;fill:var(--ink)}
+.pic .s{font-weight:400;fill:var(--mut);font-size:11.5px}
+.pic .ln{stroke:var(--line);stroke-width:2.5;fill:none}
+.pic .hot{stroke:var(--acc);stroke-width:2.5;stroke-dasharray:6 5;fill:none}
+.pic .nd{fill:var(--bg);stroke:var(--ink);stroke-width:2}
+.pic .ai{fill:var(--acc)}
+.pic .ai+text,.pic .wt{fill:#fff}
+section{padding:56px 0;border-top:1.5px solid var(--ink)}
+h2{font-size:clamp(28px,3.6vw,40px);line-height:1.1;margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--pan);border-radius:8px;padding:22px}
+.card h3{margin:0 0 8px;font-size:19px;line-height:1.25}
+.card p{margin:0;color:var(--mut)}
+.tag{display:inline-block;font-size:13px;font-weight:500;padding:3px 10px;border-radius:999px;margin-bottom:10px;border:1.5px solid var(--line);color:var(--mut)}
+.tag.c{border-color:var(--acc2);color:var(--acc2)}
+.card a.more{display:inline-block;margin-top:12px;font-weight:700;color:var(--acc2)}
+h3.sub{font-size:20px;margin:36px 0 14px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;counter-reset:s}
+.steps div{padding:18px 20px 18px 0;border-top:4px solid var(--ink)}
+.steps div:first-child{border-color:var(--acc)}
+.steps b{display:block;font-size:40px;line-height:1;margin-bottom:8px}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.links a{background:var(--pan);padding:12px 18px;border-radius:6px;text-decoration:none;font-weight:500;min-height:44px}
+.cta{background:var(--acc);color:#fff;border:0}
+.cta h2{color:#fff}.cta p{font-size:19px;margin:0 0 22px;max-width:36em}
+.cta .btn{background:#fff;color:#141210;border-color:#fff}
+footer{padding:22px 0;color:var(--mut);font-size:14px}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<div class="w">
+<nav><b>Oleg Vdovin</b><div class="lang" role="group" aria-label="Language"><button id="b-ru" aria-pressed="true">RU</button><button id="b-kz" aria-pressed="false">KZ</button><button id="b-en" aria-pressed="false">EN</button></div></nav>
+<div class="hero">
+<div>
+<h1 data-t="h1"></h1>
+<p class="lead" data-t="lead"></p>
+<div class="btns"><a class="btn p" href="https://t.me/ipgleg" data-t="tg"></a><a class="btn" href="https://github.com/oleg-vdv" data-t="gh"></a></div>
+<p class="mail"><span data-t="ml"></span> <a href="mailto:ipgleg@gmail.com">ipgleg@gmail.com</a></p>
+</div>
+<div class="pic">
+<svg viewBox="0 0 520 330" role="img" aria-label="Network diagram">
+<path class="ln" d="M90 70 H260 M260 70 V165 M260 165 H90 M260 165 H430 M260 165 V265 M90 265 H430"/>
+<path class="hot" d="M430 70 C370 70 300 110 270 155"/>
+<rect class="nd" x="20" y="45" width="140" height="50" rx="8"/><text x="90" y="67" text-anchor="middle" data-t="n1"></text><text class="s" x="90" y="84" text-anchor="middle">Cisco · Juniper · Huawei</text>
+<rect class="nd" x="200" y="45" width="120" height="50" rx="8"/><text x="260" y="75" text-anchor="middle" data-t="n2"></text>
+<rect class="nd" x="370" y="45" width="130" height="50" rx="8" style="stroke:var(--acc)"/><text x="435" y="67" text-anchor="middle" data-t="n3"></text><text class="s" x="435" y="84" text-anchor="middle">ARP · DHCP · VLAN</text>
+<rect class="nd" x="20" y="140" width="140" height="50" rx="8"/><text x="90" y="162" text-anchor="middle" data-t="n4"></text><text class="s" x="90" y="179" text-anchor="middle">Wazuh</text>
+<rect class="ai" x="195" y="135" width="130" height="60" rx="30"/><text class="wt" x="260" y="160" text-anchor="middle" data-t="n5"></text><text class="wt s" style="fill:#fff" x="260" y="177" text-anchor="middle" data-t="n5s"></text>
+<rect class="nd" x="360" y="140" width="140" height="50" rx="8"/><text x="430" y="162" text-anchor="middle" data-t="n6"></text><text class="s" x="430" y="179" text-anchor="middle">RU · KZ · EN</text>
+<rect class="nd" x="20" y="240" width="140" height="50" rx="8"/><text x="90" y="270" text-anchor="middle" data-t="n7"></text>
+<rect class="nd" x="200" y="240" width="120" height="50" rx="8"/><text x="260" y="270" text-anchor="middle" data-t="n8"></text>
+<rect class="nd" x="360" y="240" width="140" height="50" rx="8"/><text x="430" y="270" text-anchor="middle" data-t="n9"></text>
+<text class="s" x="260" y="320" text-anchor="middle" data-t="cap"></text>
+</svg>
+</div>
+</div>
+</div>
+
+<section><div class="w"><h2 data-t="sv"></h2><div class="grid" id="svc"></div></div></section>
+
+<section><div class="w"><h2 data-t="pr"></h2>
+<h3 class="sub" data-t="pr1"></h3><div class="grid" id="open"></div>
+<h3 class="sub" data-t="pr2"></h3><div class="grid" id="closed"></div>
+</div></section>
+
+<section><div class="w"><h2 data-t="hw"></h2><div class="steps" id="steps"></div></div></section>
+
+<section><div class="w"><h2 data-t="rd"></h2><div class="links">
+<a href="https://habr.com/ru/users/ipgleg/articles/">Habr</a><a href="https://dev.to/olegvdv">dev.to</a><a href="https://www.instagram.com/vdovin5861/">Instagram</a><a href="https://www.threads.net/@vdovin5861">Threads</a><a href="https://huggingface.co/oleg-vdv">Hugging Face</a><a href="https://www.kaggle.com/benchmarks/ipgleg/kz-scam-shield">Kaggle: KZ Scam Shield</a>
+</div></div></section>
+
+<section class="cta"><div class="w"><h2 data-t="ct"></h2><p data-t="ctp"></p><div class="btns"><a class="btn" href="https://t.me/ipgleg">Telegram @ipgleg</a><a class="btn" href="mailto:ipgleg@gmail.com">ipgleg@gmail.com</a></div></div></section>
+<footer><div class="w" data-t="ft"></div></footer>
+
+<script>
+{
+const T={
+ru:{title:"Олег Вдовин: ИИ и безопасность",h1:"ИИ-агенты и безопасность для бизнеса в Казахстане",lead:"Преподаю защиту информации и компьютерные сети в Алматы. Собираю ИИ-агентов под задачи компании и проверяю, чтобы они не сливали данные и не велись на мошенников. Работаю на русском, казахском и английском.",tg:"Написать в Telegram",gh:"Открытый код на GitHub",
+n1:"Ваша сеть",n2:"Коммутатор",n3:"Атака",n4:"SOC",n5:"ИИ-агент",n5s:"под вашу задачу",n6:"Чат-бот",n7:"Сотрудники",n8:"Документы",n9:"Клиенты",cap:"Где я помогаю: от конфигов сети до ИИ-бота для клиентов",
+sv:"Что могу сделать для вас",pr:"Продукты",pr1:"Открытый код",pr2:"Закрытые продукты, покажу демо",hw:"Как работаем",rd:"Где почитать и посмотреть",
+ct:"Есть задача? Давайте обсудим",ctp:"Расскажите в двух словах, что нужно. Отвечу и предложу, как это можно сделать.",ft:"Олег Вдовин, Алматы",ml:"Почта:",open:"Открытый код",closed:"Закрыт",more:"Смотреть на GitHub",ask:"Обсудить в Telegram"},
+kz:{title:"Олег Вдовин: ЖИ және қауіпсіздік",h1:"Қазақстандағы бизнеске арналған ЖИ-агенттер және қауіпсіздік",lead:"Алматыда ақпаратты қорғау және компьютерлік желілер пәндерінен сабақ беремін. Компанияның нақты міндеттеріне ЖИ-агенттер жасаймын және олардың деректерді таратпауын, алаяқтарға алданбауын тексеремін. Орыс, қазақ және ағылшын тілдерінде жұмыс істеймін.",tg:"Telegram-ға жазу",gh:"GitHub-тағы ашық код",
+n1:"Сіздің желіңіз",n2:"Коммутатор",n3:"Шабуыл",n4:"SOC",n5:"ЖИ-агент",n5s:"сіздің міндетіңізге",n6:"Чат-бот",n7:"Қызметкерлер",n8:"Құжаттар",n9:"Клиенттер",cap:"Қайда көмектесемін: желі баптауларынан клиенттерге арналған ЖИ-ботқа дейін",
+sv:"Сізге не істей аламын",pr:"Өнімдер",pr1:"Ашық код",pr2:"Жабық өнімдер, демо көрсетемін",hw:"Қалай жұмыс істейміз",rd:"Қайда оқып, көруге болады",
+ct:"Міндетіңіз бар ма? Талқылайық",ctp:"Не керек екенін қысқаша жазыңыз. Жауап беріп, оны қалай жасауға болатынын ұсынамын.",ft:"Олег Вдовин, Алматы",ml:"Пошта:",open:"Ашық код",closed:"Жабық",more:"GitHub-та көру",ask:"Telegram-да талқылау"},
+en:{title:"Oleg Vdovin: AI and security",h1:"AI agents and security for businesses in Kazakhstan",lead:"I teach information security and computer networks in Almaty. I build AI agents for a company's real tasks and make sure they don't leak data or fall for scams. I work in Russian, Kazakh and English.",tg:"Message me on Telegram",gh:"Open source on GitHub",
+n1:"Your network",n2:"Switch",n3:"Attack",n4:"SOC",n5:"AI agent",n5s:"built for your task",n6:"Chatbot",n7:"Staff",n8:"Documents",n9:"Customers",cap:"Where I help: from network configs to a customer-facing AI bot",
+sv:"What I can do for you",pr:"Products",pr1:"Open source",pr2:"Private products, demo on request",hw:"How we work",rd:"Read and watch",
+ct:"Got a task? Let's talk",ctp:"Tell me in a couple of lines what you need. I'll reply and suggest how to do it.",ft:"Oleg Vdovin, Almaty",ml:"Email:",open:"Open source",closed:"Private",more:"View on GitHub",ask:"Ask on Telegram"}};
+const S=[
+{ru:["ИИ-агент под ключ","Бот для клиентов, помощник для сотрудников, агент, который сам разбирает заявки или документы. От идеи до запуска, с проверкой на утечки и мошенников."],kz:["Толық дайын ЖИ-агент","Клиенттерге арналған бот, қызметкерлерге көмекші, өтінімдерді немесе құжаттарды өзі талдайтын агент. Идеядан іске қосуға дейін, деректердің таралуына және алаяқтыққа тексерумен."],en:["Custom AI agents, end to end","A bot for your customers, an assistant for your staff, an agent that sorts requests or documents. From idea to launch, tested for leaks and scams."]},
+{ru:["Проверка вашего ИИ-бота","Тесты на русском, казахском и английском: мошеннические сценарии, утечки данных, неверные ответы. Отчёт можно повторить после каждого обновления."],kz:["ЖИ-ботыңызды тексеру","Орыс, қазақ және ағылшын тілдеріндегі тесттер: алаяқтық сценарийлері, деректердің таралуы, қате жауаптар. Әр жаңартудан кейін есепті қайталауға болады."],en:["Testing your AI bot","Tests in Russian, Kazakh and English: scam scenarios, data leaks, wrong answers. You can rerun the report after every update."]},
+{ru:["ИИ в SOC","Настройка Wazuh и локальная сортировка алертов, чтобы аналитики не тонули в шуме. Логи остаются у вас."],kz:["SOC-тағы ЖИ","Wazuh баптау және алерттерді жергілікті сұрыптау, талдаушылар шуға батып кетпеуі үшін. Логтар сізде қалады."],en:["AI in the SOC","Wazuh setup and local alert triage, so analysts don't drown in noise. Your logs stay with you."]},
+{ru:["Безопасность сетей","Аудит конфигураций Cisco, Juniper, Huawei. Разбор атак внутри сети (ARP, DHCP, VLAN) и как от них закрыться."],kz:["Желі қауіпсіздігі","Cisco, Juniper, Huawei конфигурацияларының аудиті. Желі ішіндегі шабуылдар (ARP, DHCP, VLAN) және олардан қалай қорғану керек."],en:["Network security","Config audits for Cisco, Juniper and Huawei. Attacks inside the network (ARP, DHCP, VLAN) and how to stop them."]},
+{ru:["Обучение команд","Практика по сетевой безопасности и безопасной работе с ИИ. Лабораторные на живых стендах, а не слайды."],kz:["Командаларды оқыту","Желі қауіпсіздігі және ЖИ-мен қауіпсіз жұмыс бойынша практика. Слайдтар емес, нақты стендтердегі зертханалық жұмыстар."],en:["Team training","Hands-on classes on network security and using AI safely. Real labs, not slides."]}];
+const O=[
+{id:"kezekshi-l1",n:"kezekshi-l1",ru:"Локальная сортировка алертов Wazuh, модель Gemma 4 дообучена под задачу.",kz:"Wazuh алерттерін жергілікті сұрыптау, Gemma 4 моделі осы міндетке қосымша оқытылған.",en:"Local Wazuh alert triage with a fine-tuned Gemma 4."},
+{id:"moneygate",n:"MoneyGate",ru:"Защита для ИИ-агентов, которые работают с деньгами: проверка на мошенничество, лимиты, журнал действий.",kz:"Ақшамен жұмыс істейтін ЖИ-агенттерге арналған қорғаныс: алаяқтыққа тексеру, лимиттер, әрекеттер журналы.",en:"A safety gate for AI agents that move money: scam checks, limits, an action log."},
+{id:"AI-Gateway",n:"AI-Gateway",ru:"Прячет персональные данные и секреты, прежде чем запрос уйдёт в ChatGPT, Claude или Gemini.",kz:"Сұрау ChatGPT, Claude немесе Gemini-ге жіберілмес бұрын жеке деректер мен құпияларды жасырады.",en:"Hides personal data and secrets before a prompt reaches ChatGPT, Claude or Gemini."},
+{id:"kepil",n:"kepil",ru:"Контроль действий ИИ-агентов: журнал, который нельзя переписать, и откат.",kz:"ЖИ-агенттердің әрекеттерін бақылау: өзгертуге болмайтын журнал және кері қайтару.",en:"Accountability for AI agents: a log nobody can rewrite, and undo."},
+{id:"proofbyte",n:"proofbyte",ru:"Доказательства для аудиторов: инвентаризация криптографии и проверка журналов агентов.",kz:"Аудиторларға арналған дәлелдер: криптографияны түгендеу және агент журналдарын тексеру.",en:"Evidence for auditors: crypto inventory and AI-agent log checks."}];
+const C=[
+{n:"AgentQA",ru:"Платформа тестирования ИИ-ботов и агентов на RU/KZ/EN. Подключаете бота, запускаете наборы тестов, получаете отчёт и сравнение версий.",kz:"ЖИ-боттар мен агенттерді RU/KZ/EN тілдерінде тестілеу платформасы. Ботты қосасыз, тесттер жиынын іске қосасыз, есеп пен нұсқаларды салыстыруды аласыз.",en:"A platform for testing AI bots and agents in RU/KZ/EN. Connect your bot, run test sets, get a report and a version comparison."},
+{n:"SafeCheck.kz",ru:"ИИ-помощник по безопасности для малого и среднего бизнеса: внешний сканер, проверка на соответствие требованиям, отчёты, Telegram-бот.",kz:"Шағын және орта бизнеске арналған қауіпсіздік бойынша ЖИ-көмекші: сыртқы сканер, талаптарға сәйкестікті тексеру, есептер, Telegram-бот.",en:"An AI security assistant for small and medium businesses: external scanner, compliance checks, reports, a Telegram bot."},
+{n:"DrillSafe",ru:"Учебные фишинговые симуляции и короткие уроки для сотрудников. Цель: чтобы люди реже ошибались, а не наказывать их.",kz:"Қызметкерлерге арналған оқу фишинг симуляциялары және қысқа сабақтар. Мақсаты: адамдарды жазалау емес, қателерді азайту.",en:"Phishing drills and short lessons for staff. The goal is fewer mistakes, not punishment."},
+{n:"Kepil KZ Pack",ru:"Пакет документации на системы ИИ под требования Республики Казахстан.",kz:"Қазақстан Республикасының талаптарына сай ЖИ жүйелеріне арналған құжаттар пакеті.",en:"Documentation for AI systems under Kazakhstan's requirements."},
+{n:"MedManager Expert",ru:"Помощник для руководителей в здравоохранении, отвечает со ссылками на нормативные акты РК.",kz:"Денсаулық сақтау саласындағы басшыларға арналған көмекші, ҚР нормативтік актілеріне сілтеме жасап жауап береді.",en:"An assistant for healthcare managers that answers with references to Kazakhstan's regulations."}];
+const P=[
+{ru:"Созвон на 30 минут, вы рассказываете задачу.",kz:"30 минуттық қоңырау, сіз міндетті айтып бересіз.",en:"A 30-minute call where you tell me the problem."},
+{ru:"Предлагаю решение, сроки и цену.",kz:"Шешімді, мерзімді және бағаны ұсынамын.",en:"I propose a solution, a timeline and a price."},
+{ru:"Пилот на ваших данных или на тестовом стенде.",kz:"Сіздің деректеріңізде немесе тест стендінде пилот жасаймын.",en:"A pilot on your data or a test bench."},
+{ru:"Запуск, передаю всё вашей команде и объясняю, как поддерживать.",kz:"Іске қосамыз, бәрін командаңызға тапсырып, қалай қолдау керегін түсіндіремін.",en:"Launch, then I hand it over to your team and show how to keep it running."}];
+const L=["ru","kz","en"];
+const e=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pick=()=>{const h=location.hash.slice(1);return L.includes(h)?h:"ru"};
+function render(l){
+const t=T[l];
+document.documentElement.lang=l==="kz"?"kk":l;
+document.title=t.title;
+document.querySelectorAll("[data-t]").forEach(n=>{n.textContent=t[n.dataset.t]});
+document.getElementById("svc").innerHTML=S.map(s=>`<div class="card"><h3>${e(s[l][0])}</h3><p>${e(s[l][1])}</p></div>`).join("");
+document.getElementById("open").innerHTML=O.map(o=>`<div class="card"><span class="tag">${e(t.open)}</span><h3>${e(o.n)}</h3><p>${e(o[l])}</p><a class="more" href="https://github.com/oleg-vdv/${e(o.id)}">${e(t.more)}</a></div>`).join("");
+document.getElementById("closed").innerHTML=C.map(c=>`<div class="card"><span class="tag c">${e(t.closed)}</span><h3>${e(c.n)}</h3><p>${e(c[l])}</p><a class="more" href="https://t.me/ipgleg">${e(t.ask)}</a></div>`).join("");
+document.getElementById("steps").innerHTML=P.map((p,i)=>`<div><b>${i+1}</b>${e(p[l])}</div>`).join("");
+L.forEach(x=>document.getElementById("b-"+x).setAttribute("aria-pressed",x===l));
+}
+L.forEach(x=>{document.getElementById("b-"+x).onclick=()=>{render(x);try{history.replaceState(null,"","#"+x)}catch(_){}}});
+window.addEventListener("hashchange",()=>render(pick()));
+render(pick());
+}
+</script>
+</body>
+</html>
